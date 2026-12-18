@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaad Service</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>ZAAD SERVICE</h1>
+        <p class="subtitle">Mobile Money Web App</p>
+
+        <div class="balance-box">
+            <p>My Balance</p>
+            <h2 id="balance">$1000.00</h2>
+        </div>
+
+        <button onclick="checkBalance()">
+            1. Check Balance
+        </button>
+
+        <button onclick="showSend()">
+            2. Send Money
+        </button>
+
+        <button onclick="showOther()">
+            3. Other Options
+        </button>
+
+        <div id="sendSection" class="section">
+
+            <h3>Send Money</h3>
+
+            <input type="text" id="phone"
+                   placeholder="Phone Number">
+
+            <input type="number" id="amount"
+                   placeholder="Amount">
+
+            <input type="password" id="pin"
+                   placeholder="PIN">
+
+            <button onclick="sendMoney()">
+                Send
+            </button>
+
+        </div>
+
+        <div id="otherSection" class="section">
+
+            <h3>Other Options</h3>
+
+            <button onclick="alert('Buy Airtime')">
+                Buy Airtime
+            </button>
+
+            <button onclick="alert('Pay Bills')">
+                Pay Bills
+            </button>
+
+        </div>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
